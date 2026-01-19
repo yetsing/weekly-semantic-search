@@ -6,9 +6,10 @@
 
 依赖 uv ，安装可看 [Installation](https://docs.astral.sh/uv/getting-started/installation/)
 
-clone 仓库，执行下列命令
+clone 仓库，使用 uv 同步环境和运行
 
 ```shell
+git clone --recurse-submodules https://github.com/yetsing/weekly-semantic-search
 uv sync
 uv run main.py
 ```
